@@ -1,0 +1,799 @@
+{
+  "report_date": "2026-12-22",
+  "data_date": "2026-12-21",
+  "market_open_today": true,
+  "holiday_source": "twse",
+  "generated_at": "2026-12-22T07:20:55+08:00",
+  "sources": [
+    {
+      "name": "twse_holiday",
+      "url": "https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule?response=json",
+      "ok": true,
+      "error": null,
+      "elapsed_ms": 360
+    },
+    {
+      "name": "twse_index",
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261221&type=ALLBUT0999&response=json",
+      "ok": false,
+      "error": "價格指數：SourceError: 看不懂的數字：'--'",
+      "elapsed_ms": 219
+    },
+    {
+      "name": "twse_institutional",
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?type=day&dayDate=20261221&response=json",
+      "ok": true,
+      "error": null,
+      "elapsed_ms": 94
+    },
+    {
+      "name": "twse_margin",
+      "url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261221&selectType=MS&response=json",
+      "ok": true,
+      "error": null,
+      "elapsed_ms": 94
+    },
+    {
+      "name": "twse_etf_institutional",
+      "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261221&selectType=ALL&response=json",
+      "ok": true,
+      "error": null,
+      "elapsed_ms": 2121
+    },
+    {
+      "name": "twse_ex_dividend",
+      "url": "https://www.twse.com.tw/rwd/zh/exRight/TWT48U?response=json",
+      "ok": true,
+      "error": null,
+      "elapsed_ms": 93
+    },
+    {
+      "name": "news_yahoo",
+      "url": "https://tw.stock.yahoo.com/rss?category=tw-market",
+      "ok": true,
+      "error": null,
+      "elapsed_ms": 636
+    },
+    {
+      "name": "news_udn",
+      "url": "https://money.udn.com/rssfeed/news/1001/5590?ch=money",
+      "ok": true,
+      "error": null,
+      "elapsed_ms": 430
+    },
+    {
+      "name": "news_cnyes",
+      "url": "https://api.cnyes.com/media/api/v1/newslist/category/tw_stock?limit=100",
+      "ok": true,
+      "error": null,
+      "elapsed_ms": 1339
+    }
+  ],
+  "warnings": [
+    "開休市清單裡沒有 2026 年的日期，可能還沒更新"
+  ],
+  "index": {
+    "taiex": null,
+    "turnover": {
+      "value_twd": 753652950258,
+      "display": {
+        "value": "7,536.5 億"
+      }
+    },
+    "breadth": {
+      "up": 868,
+      "down": 157,
+      "display": {
+        "up": "868 家",
+        "down": "157 家"
+      }
+    }
+  },
+  "sectors": null,
+  "institutional": {
+    "foreign": {
+      "net_twd": 50558666200,
+      "display": "+505.6 億"
+    },
+    "investment_trust": {
+      "net_twd": 4180039564,
+      "display": "+41.8 億"
+    },
+    "dealer": {
+      "net_twd": 9781972811,
+      "display": "+97.8 億"
+    },
+    "total": {
+      "net_twd": 64520678575,
+      "display": "+645.2 億"
+    }
+  },
+  "margin": {
+    "financing_balance_k_twd": 424005710,
+    "financing_change_k_twd": 2033486,
+    "short_balance_lots": 192975,
+    "short_change_lots": 4992,
+    "display": {
+      "financing_balance": "4,240.1 億",
+      "financing_change": "+20.3 億",
+      "short_balance": "192,975 張",
+      "short_change": "+4,992 張"
+    }
+  },
+  "etfs": [
+    {
+      "code": "0050",
+      "name": "元大台灣50",
+      "close": 93.15,
+      "change": 3.15,
+      "change_pct": 3.5,
+      "volume_lots": 137786,
+      "foreign_net_lots": 3937,
+      "trust_net_lots": 2200,
+      "dealer_net_lots": 47880,
+      "display": {
+        "close": "93.15",
+        "change_pct": "+3.50%",
+        "volume": "137,786 張",
+        "foreign_net": "+3,937 張",
+        "trust_net": "+2,200 張",
+        "dealer_net": "+47,880 張"
+      }
+    },
+    {
+      "code": "006208",
+      "name": "富邦台50",
+      "close": 209.8,
+      "change": 7.25,
+      "change_pct": 3.58,
+      "volume_lots": 4483,
+      "foreign_net_lots": -1068,
+      "trust_net_lots": 0,
+      "dealer_net_lots": 1151,
+      "display": {
+        "close": "209.80",
+        "change_pct": "+3.58%",
+        "volume": "4,483 張",
+        "foreign_net": "-1,068 張",
+        "trust_net": "0 張",
+        "dealer_net": "+1,151 張"
+      }
+    },
+    {
+      "code": "0056",
+      "name": "元大高股息",
+      "close": 45.92,
+      "change": 0.95,
+      "change_pct": 2.11,
+      "volume_lots": 28560,
+      "foreign_net_lots": 2137,
+      "trust_net_lots": 175,
+      "dealer_net_lots": -7927,
+      "display": {
+        "close": "45.92",
+        "change_pct": "+2.11%",
+        "volume": "28,560 張",
+        "foreign_net": "+2,137 張",
+        "trust_net": "+175 張",
+        "dealer_net": "-7,927 張"
+      }
+    },
+    {
+      "code": "00878",
+      "name": "國泰永續高股息",
+      "close": 28.27,
+      "change": 0.61,
+      "change_pct": 2.21,
+      "volume_lots": 34065,
+      "foreign_net_lots": 2871,
+      "trust_net_lots": -300,
+      "dealer_net_lots": -8694,
+      "display": {
+        "close": "28.27",
+        "change_pct": "+2.21%",
+        "volume": "34,065 張",
+        "foreign_net": "+2,871 張",
+        "trust_net": "-300 張",
+        "dealer_net": "-8,694 張"
+      }
+    },
+    {
+      "code": "00919",
+      "name": "群益台灣精選高息",
+      "close": 26.29,
+      "change": 0.65,
+      "change_pct": 2.54,
+      "volume_lots": 61768,
+      "foreign_net_lots": 5146,
+      "trust_net_lots": 0,
+      "dealer_net_lots": 5191,
+      "display": {
+        "close": "26.29",
+        "change_pct": "+2.54%",
+        "volume": "61,768 張",
+        "foreign_net": "+5,146 張",
+        "trust_net": "0 張",
+        "dealer_net": "+5,191 張"
+      }
+    }
+  ],
+  "ex_dividend": [],
+  "news": [
+    {
+      "title": "12月22日重要財經行事曆",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/5607/9954467",
+      "published_at": "2026-12-22T06:53:51+08:00"
+    },
+    {
+      "title": "台股上攻但成交量縮　光通訊配防禦21強",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E4%B8%8A%E6%94%BB%E4%BD%86%E6%88%90%E4%BA%A4%E9%87%8F%E7%B8%AE-%E5%85%89%E9%80%9A%E8%A8%8A%E9%85%8D%E9%98%B2%E7%A6%A621%E5%BC%B7-225000417.html",
+      "published_at": "2026-12-22T06:50:00+08:00"
+    },
+    {
+      "title": "鴻海處女秀掀話題 AI電動車應用聚焦",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E8%99%95%E5%A5%B3%E7%A7%80%E6%8E%80%E8%A9%B1%E9%A1%8C-ai%E9%9B%BB%E5%8B%95%E8%BB%8A%E6%87%89%E7%94%A8%E8%81%9A%E7%84%A6-224803184.html",
+      "published_at": "2026-12-22T06:48:03+08:00"
+    },
+    {
+      "title": "0050已417萬人上車！台股「20檔ETF」受益人數齊創高　主動式不到一半",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/0050%E5%B7%B2417%E8%90%AC%E4%BA%BA%E4%B8%8A%E8%BB%8A-%E5%8F%B0%E8%82%A1-20%E6%AA%94etf-%E5%8F%97%E7%9B%8A%E4%BA%BA%E6%95%B8%E9%BD%8A%E5%89%B5%E9%AB%98-%E4%B8%BB%E5%8B%95%E5%BC%8F%E4%B8%8D%E5%88%B0-224500230.html",
+      "published_at": "2026-12-22T06:45:00+08:00"
+    },
+    {
+      "title": "台股恐慌近尾聲？「31強」回歸多頭",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%81%90%E6%85%8C%E8%BF%91%E5%B0%BE%E8%81%B2-31%E5%BC%B7-%E5%9B%9E%E6%AD%B8%E5%A4%9A%E9%A0%AD-223500246.html",
+      "published_at": "2026-12-22T06:35:00+08:00"
+    },
+    {
+      "title": "【盤前】晶片管制法案通過費半收黑！台指夜盤跌12點　台股今拚反彈續航",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E9%80%9A%E9%81%8E%E8%B2%BB%E5%8D%8A%E6%94%B6%E9%BB%91-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E8%B7%8C12%E9%BB%9E-%E5%8F%B0%E8%82%A1%E4%BB%8A%E6%8B%9A%E5%8F%8D%E5%BD%88%E7%BA%8C%E8%88%AA-222700969.html",
+      "published_at": "2026-12-22T06:27:00+08:00"
+    },
+    {
+      "title": "台股反攻2劇本！機器人、資安、低軌衛星強 10檔指標股",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%8F%8D%E6%94%BB2%E5%8A%87%E6%9C%AC-%E6%A9%9F%E5%99%A8%E4%BA%BA-%E8%B3%87%E5%AE%89-%E4%BD%8E%E8%BB%8C%E8%A1%9B%E6%98%9F%E5%BC%B7-10%E6%AA%94%E6%8C%87%E6%A8%99%E8%82%A1-220530333.html",
+      "published_at": "2026-12-22T06:05:30+08:00"
+    },
+    {
+      "title": "破底翻成形！台股衝4萬點可追？摩爾謝晨彥示警：套牢區在前方",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E7%A0%B4%E5%BA%95%E7%BF%BB%E6%88%90%E5%BD%A2-%E5%8F%B0%E8%82%A1%E8%A1%9D4%E8%90%AC%E9%BB%9E%E5%8F%AF%E8%BF%BD-%E6%91%A9%E7%88%BE%E8%AC%9D%E6%99%A8%E5%BD%A5%E7%A4%BA%E8%AD%A6-%E5%A5%97%E7%89%A2%E5%8D%80%E5%9C%A8%E5%89%8D%E6%96%B9-220500404.html",
+      "published_at": "2026-12-22T06:05:00+08:00"
+    },
+    {
+      "title": "友達ADR21日下跌0.05美元跌幅0.73%折台股22.33元",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%8B%E9%81%94adr21%E6%97%A5%E4%B8%8B%E8%B7%8C0-05%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%850-73-%E6%8A%98%E5%8F%B0%E8%82%A122-33%E5%85%83-215135770.html",
+      "published_at": "2026-12-22T05:51:35+08:00"
+    },
+    {
+      "title": "中華電信ADR21日上漲0.31美元漲幅0.59%折台股174.11元",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1adr21%E6%97%A5%E4%B8%8A%E6%BC%B20-31%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%850-59-%E6%8A%98%E5%8F%B0%E8%82%A1174-11%E5%85%83-215131086.html",
+      "published_at": "2026-12-22T05:51:31+08:00"
+    },
+    {
+      "title": "聯電ADR21日下跌0.12美元跌幅0.90%折台股87.60元",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/%E8%81%AF%E9%9B%BBadr21%E6%97%A5%E4%B8%8B%E8%B7%8C0-12%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%850-90-%E6%8A%98%E5%8F%B0%E8%82%A187-60%E5%85%83-215129415.html",
+      "published_at": "2026-12-22T05:51:29+08:00"
+    },
+    {
+      "title": "這波不是空頭！法銀「3理由」撐盤　科技股評價已經變便宜",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E9%80%99%E6%B3%A2%E4%B8%8D%E6%98%AF%E7%A9%BA%E9%A0%AD-%E6%B3%95%E9%8A%80-3%E7%90%86%E7%94%B1-%E6%92%90%E7%9B%A4-%E7%A7%91%E6%8A%80%E8%82%A1%E8%A9%95%E5%83%B9%E5%B7%B2%E7%B6%93%E8%AE%8A%E4%BE%BF%E5%AE%9C-215000223.html",
+      "published_at": "2026-12-22T05:50:00+08:00"
+    },
+    {
+      "title": "台積電ADR21日上漲2.98美元漲幅0.84%折台股2365.36元",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr21%E6%97%A5%E4%B8%8A%E6%BC%B22-98%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%850-84-%E6%8A%98%E5%8F%B0%E8%82%A12365-36%E5%85%83-214623715.html",
+      "published_at": "2026-12-22T05:46:23+08:00"
+    },
+    {
+      "title": "〈台股盤前要聞〉環球晶徐秀蘭：明年營運展望超預期、國票金明年股利配發率恐難維持9成",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%89%8D%E8%A6%81%E8%81%9E-%E7%92%B0%E7%90%83%E6%99%B6%E5%BE%90%E7%A7%80%E8%98%AD-%E6%98%8E%E5%B9%B4%E7%87%9F%E9%81%8B%E5%B1%95%E6%9C%9B%E8%B6%85%E9%A0%90%E6%9C%9F-%E5%9C%8B%E7%A5%A8%E9%87%91%E6%98%8E%E5%B9%B4%E8%82%A1%E5%88%A9%E9%85%8D%E7%99%BC%E7%8E%87%E6%81%90%E9%9B%A3%E7%B6%AD%E6%8C%819%E6%88%90-211003878.html",
+      "published_at": "2026-12-22T05:10:03+08:00"
+    },
+    {
+      "title": "台股上周V轉！「44強」資金大挪移",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E4%B8%8A%E5%91%A8v%E8%BD%89-44%E5%BC%B7-%E8%B3%87%E9%87%91%E5%A4%A7%E6%8C%AA%E7%A7%BB-210500133.html",
+      "published_at": "2026-12-22T05:05:00+08:00"
+    },
+    {
+      "title": "12月22日 五件財經大事搶先看",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/5607/9954392",
+      "published_at": "2026-12-22T04:38:58+08:00"
+    },
+    {
+      "title": "台股拚戰 亞系外資沒放假 專家：後市留意期貨淨空單水位及匯率走勢",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/5607/9954211",
+      "published_at": "2026-12-22T04:04:08+08:00"
+    },
+    {
+      "title": "法人：集團、投信作帳行情躍主流 台股短線買大不買小 看好五大族群",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/5607/9954168",
+      "published_at": "2026-12-22T03:56:21+08:00"
+    },
+    {
+      "title": "CoWoS 需求預測 小摩下修",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/5607/9954218",
+      "published_at": "2026-12-22T03:50:46+08:00"
+    },
+    {
+      "title": "精誠揪伴攻資安商機 瞄準中小企業",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/5710/9953880",
+      "published_at": "2026-12-22T03:06:01+08:00"
+    },
+    {
+      "title": "張忠謀開創晶圓代工模式 外媒回顧台積電市占破七成傳奇",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/%E5%BC%B5%E5%BF%A0%E8%AC%80%E9%96%8B%E5%89%B5%E6%99%B6%E5%9C%93%E4%BB%A3%E5%B7%A5%E6%A8%A1%E5%BC%8F-%E5%A4%96%E5%AA%92%E5%9B%9E%E9%A1%A7%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%B8%82%E5%8D%A0%E7%A0%B4%E4%B8%83%E6%88%90%E5%82%B3%E5%A5%87-185952224.html",
+      "published_at": "2026-12-22T02:59:52+08:00"
+    },
+    {
+      "title": "綠色證券認證 44家獲標章",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/11074/9953979",
+      "published_at": "2026-12-22T02:25:38+08:00"
+    },
+    {
+      "title": "綠色證券認證助企業籌資 提升國際能見度",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/11074/9953978",
+      "published_at": "2026-12-22T02:23:56+08:00"
+    },
+    {
+      "title": "台股狂飆1083點！葉育碩：W底越來越完整　只差「帶量突破這關」",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%8B%82%E9%A3%861083%E9%BB%9E-%E8%91%89%E8%82%B2%E7%A2%A9-w%E5%BA%95%E8%B6%8A%E4%BE%86%E8%B6%8A%E5%AE%8C%E6%95%B4-%E5%8F%AA%E5%B7%AE-%E5%B8%B6%E9%87%8F%E7%AA%81%E7%A0%B4%E9%80%99%E9%97%9C-180700323.html",
+      "published_at": "2026-12-22T02:07:00+08:00"
+    },
+    {
+      "title": "力積電、聯發科等業績撐腰股 擔綱領跑健將",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/5607/9953879",
+      "published_at": "2026-12-22T01:35:17+08:00"
+    },
+    {
+      "title": "就市論勢／機器人、智慧裝置題材熱 逢回布局",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/5607/9953893",
+      "published_at": "2026-12-22T01:34:07+08:00"
+    },
+    {
+      "title": "茂訊樂觀強固電腦業務",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/11074/9953884",
+      "published_at": "2026-12-22T01:33:08+08:00"
+    },
+    {
+      "title": "立凱電擴產 搭非紅浪潮",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/11074/9953886",
+      "published_at": "2026-12-22T01:32:59+08:00"
+    },
+    {
+      "title": "群聯搶市 揮軍後量子密碼學 IP 授權市場",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/11074/9953883",
+      "published_at": "2026-12-22T01:31:57+08:00"
+    },
+    {
+      "title": "後量子密碼學興起 啓碁、中磊、智易迎換機潮",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/5607/9953888",
+      "published_at": "2026-12-22T01:31:37+08:00"
+    },
+    {
+      "title": "大量產能滿到明年下半年 孵育半導體小金雞",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/5710/9953895",
+      "published_at": "2026-12-22T01:30:49+08:00"
+    },
+    {
+      "title": "浪凡拓展事業 瞄準線上運彩",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/5710/9953890",
+      "published_at": "2026-12-22T01:29:43+08:00"
+    },
+    {
+      "title": "券商前11月賺2,101億",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/5607/9953887",
+      "published_at": "2026-12-22T01:29:42+08:00"
+    },
+    {
+      "title": "功率半導體廠接單旺 台半、強茂等加速拓海外版圖",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/5607/9953881",
+      "published_at": "2026-12-22T01:28:32+08:00"
+    },
+    {
+      "title": "東典、誠美材合攻 AI 商機",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/5607/9953885",
+      "published_at": "2026-12-22T01:26:51+08:00"
+    },
+    {
+      "title": "新應材揪日商 設合資公司",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/11074/9954355",
+      "published_at": "2026-12-22T01:25:47+08:00"
+    },
+    {
+      "title": "AI算力缺口擴大 台股中小主動ETF反彈空間大",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/ai%E7%AE%97%E5%8A%9B%E7%BC%BA%E5%8F%A3%E6%93%B4%E5%A4%A7-%E5%8F%B0%E8%82%A1%E4%B8%AD%E5%B0%8F%E4%B8%BB%E5%8B%95etf%E5%8F%8D%E5%BD%88%E7%A9%BA%E9%96%93%E5%A4%A7-170450090.html",
+      "published_at": "2026-12-22T01:04:50+08:00"
+    },
+    {
+      "title": "台股反彈逾4600點！專家點出法人轉向　最怕「這類人」又衝進來",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%8F%8D%E5%BD%88%E9%80%BE4600%E9%BB%9E-%E5%B0%88%E5%AE%B6%E9%BB%9E%E5%87%BA%E6%B3%95%E4%BA%BA%E8%BD%89%E5%90%91-%E6%9C%80%E6%80%95-%E9%80%99%E9%A1%9E%E4%BA%BA-%E5%8F%88%E8%A1%9D%E9%80%B2%E4%BE%86-161600847.html",
+      "published_at": "2026-12-22T00:16:00+08:00"
+    },
+    {
+      "title": "記憶體、機器人、資安輪番漲！陳重銘揭題材股操作心法　台股回彈波就看「1數據」 揭曉",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/%E8%A8%98%E6%86%B6%E9%AB%94-%E6%A9%9F%E5%99%A8%E4%BA%BA-%E8%B3%87%E5%AE%89%E8%BC%AA%E7%95%AA%E6%BC%B2-%E9%99%B3%E9%87%8D%E9%8A%98%E6%8F%AD%E9%A1%8C%E6%9D%90%E8%82%A1%E6%93%8D%E4%BD%9C%E5%BF%83%E6%B3%95-%E5%8F%B0%E8%82%A1%E5%9B%9E%E5%BD%88%E6%B3%A2%E5%B0%B1%E7%9C%8B-154500135.html",
+      "published_at": "2026-12-21T23:45:00+08:00"
+    },
+    {
+      "title": "CES 2027》鴻海成立52年首度參展！雙展位秀AI基礎設施、機器人與電動車整合",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/ces-2027-%E9%B4%BB%E6%B5%B7%E6%88%90%E7%AB%8B52%E5%B9%B4%E9%A6%96%E5%BA%A6%E5%8F%83%E5%B1%95-%E9%9B%99%E5%B1%95%E4%BD%8D%E7%A7%80ai%E5%9F%BA%E7%A4%8E%E8%A8%AD%E6%96%BD-%E6%A9%9F%E5%99%A8%E4%BA%BA%E8%88%87%E9%9B%BB%E5%8B%95%E8%BB%8A%E6%95%B4%E5%90%88-154446390.html",
+      "published_at": "2026-12-21T23:44:46+08:00"
+    },
+    {
+      "title": "10月喊5萬、12月嘆不碰台股！股海老牛曝「這種人」受傷最重　熱鬧進場含淚下車",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/10%E6%9C%88%E5%96%8A5%E8%90%AC-12%E6%9C%88%E5%98%86%E4%B8%8D%E7%A2%B0%E5%8F%B0%E8%82%A1-%E8%82%A1%E6%B5%B7%E8%80%81%E7%89%9B%E6%9B%9D-%E9%80%99%E7%A8%AE%E4%BA%BA-%E5%8F%97%E5%82%B7%E6%9C%80%E9%87%8D-152100168.html",
+      "published_at": "2026-12-21T23:21:00+08:00"
+    },
+    {
+      "title": "台股狂飆千點逼近4萬點！外資狂買472億又加空期貨　專家揭「渣男操作」",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%8B%82%E9%A3%86%E5%8D%83%E9%BB%9E%E9%80%BC%E8%BF%914%E8%90%AC%E9%BB%9E-%E5%A4%96%E8%B3%87%E7%8B%82%E8%B2%B7472%E5%84%84%E5%8F%88%E5%8A%A0%E7%A9%BA%E6%9C%9F%E8%B2%A8-%E5%B0%88%E5%AE%B6%E6%8F%AD-%E6%B8%A3%E7%94%B7%E6%93%8D%E4%BD%9C-144906352.html",
+      "published_at": "2026-12-21T22:49:06+08:00"
+    },
+    {
+      "title": "美股早盤／台股回4萬再等等？美股四指僅費半跌逾1%　Anthropic重挫8%、台積電ADR反漲近1%",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E6%97%A9%E7%9B%A4-%E5%8F%B0%E8%82%A1%E5%9B%9E4%E8%90%AC%E5%86%8D%E7%AD%89%E7%AD%89-%E7%BE%8E%E8%82%A1%E5%9B%9B%E6%8C%87%E5%83%85%E8%B2%BB%E5%8D%8A%E8%B7%8C%E9%80%BE1-anthropic%E9%87%8D%E6%8C%AB8-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E5%8F%8D%E6%BC%B2%E8%BF%911-144800620.html",
+      "published_at": "2026-12-21T22:48:00+08:00"
+    },
+    {
+      "title": "快訊／美股開盤那指繼續紅 台積電ADR也漲1.74%、台指期夜盤一度攻上40K",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E7%BE%8E%E8%82%A1%E9%96%8B%E7%9B%A4%E9%82%A3%E6%8C%87%E7%B9%BC%E7%BA%8C%E7%B4%85-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E4%B9%9F%E6%BC%B21-74-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4-144300310.html",
+      "published_at": "2026-12-21T22:43:00+08:00"
+    },
+    {
+      "title": "鴻海子公司砸13.28億元　取得中國阿爾特汽車5%股權",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E5%AD%90%E5%85%AC%E5%8F%B8%E7%A0%B813-28%E5%84%84%E5%85%83-%E5%8F%96%E5%BE%97%E4%B8%AD%E5%9C%8B%E9%98%BF%E7%88%BE%E7%89%B9%E6%B1%BD%E8%BB%8A5-%E8%82%A1%E6%AC%8A-143507576.html",
+      "published_at": "2026-12-21T22:35:07+08:00"
+    },
+    {
+      "title": "台股法人態度大變！財經達人提醒1情況：不要太多貪狗跑進來",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E6%B3%95%E4%BA%BA%E6%85%8B%E5%BA%A6%E5%A4%A7%E8%AE%8A-%E8%B2%A1%E7%B6%93%E9%81%94%E4%BA%BA%E6%8F%90%E9%86%921%E6%83%85%E6%B3%81-%E4%B8%8D%E8%A6%81%E5%A4%AA%E5%A4%9A%E8%B2%AA%E7%8B%97%E8%B7%91%E9%80%B2%E4%BE%86-142233938.html",
+      "published_at": "2026-12-21T22:22:33+08:00"
+    },
+    {
+      "title": "陳嘉偉突曬「放空13檔」喊不怕人看！台股漲1083點也沒壓力　認了YT頻道遭關閉：有在修",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/%E9%99%B3%E5%98%89%E5%81%89%E7%AA%81%E6%9B%AC-%E6%94%BE%E7%A9%BA13%E6%AA%94-%E5%96%8A%E4%B8%8D%E6%80%95%E4%BA%BA%E7%9C%8B-%E5%8F%B0%E8%82%A1%E6%BC%B21083%E9%BB%9E%E4%B9%9F%E6%B2%92%E5%A3%93%E5%8A%9B-%E8%AA%8D%E4%BA%86yt%E9%A0%BB%E9%81%93%E9%81%AD%E9%97%9C%E9%96%89-141200698.html",
+      "published_at": "2026-12-21T22:12:00+08:00"
+    },
+    {
+      "title": "外資左手買股、右手放空！達人直呼： 渣男　曝台股反彈「還差1關鍵」",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/%E5%A4%96%E8%B3%87%E5%B7%A6%E6%89%8B%E8%B2%B7%E8%82%A1-%E5%8F%B3%E6%89%8B%E6%94%BE%E7%A9%BA-%E9%81%94%E4%BA%BA%E7%9B%B4%E5%91%BC-%E6%B8%A3%E7%94%B7-%E6%9B%9D%E5%8F%B0%E8%82%A1%E5%8F%8D%E5%BD%88-140000233.html",
+      "published_at": "2026-12-21T22:00:00+08:00"
+    },
+    {
+      "title": "台股大漲1083點！陳重銘：最擔心美國「這變數」：明天見真章",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%A4%A7%E6%BC%B21083%E9%BB%9E-%E9%99%B3%E9%87%8D%E9%8A%98-%E6%9C%80%E6%93%94%E5%BF%83%E7%BE%8E%E5%9C%8B-%E9%80%99%E8%AE%8A%E6%95%B8-%E6%98%8E%E5%A4%A9%E8%A6%8B%E7%9C%9F%E7%AB%A0-135700815.html",
+      "published_at": "2026-12-21T21:57:00+08:00"
+    },
+    {
+      "title": "出國旅遊增溫！富邦人壽揭旅平險投保大數據 天蠍座最愛幫親友揪團",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700830",
+      "published_at": "2026-12-21T21:39:50+08:00"
+    },
+    {
+      "title": "0050投資人數突破417萬人再創高 主動式ETF逾7成掉粉",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700827",
+      "published_at": "2026-12-21T21:36:38+08:00"
+    },
+    {
+      "title": "台積電上榜！外媒點名12月必抱「3檔股票」跌越兇反被看好",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%B8%8A%E6%A6%9C-%E5%A4%96%E5%AA%92%E9%BB%9E%E5%90%8D12%E6%9C%88%E5%BF%85%E6%8A%B1-3%E6%AA%94%E8%82%A1%E7%A5%A8-%E8%B7%8C%E8%B6%8A%E5%85%87%E5%8F%8D%E8%A2%AB%E7%9C%8B%E5%A5%BD-133600962.html",
+      "published_at": "2026-12-21T21:36:00+08:00"
+    },
+    {
+      "title": "鴻海奪IR Impact 4大獎　連2年大中華區獲獎最多",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E5%A5%AAir-impact-4%E5%A4%A7%E7%8D%8E-%E9%80%A32%E5%B9%B4%E5%A4%A7%E4%B8%AD%E8%8F%AF%E5%8D%80%E7%8D%B2%E7%8D%8E%E6%9C%80%E5%A4%9A-132800801.html",
+      "published_at": "2026-12-21T21:28:00+08:00"
+    },
+    {
+      "title": "AI重心跨向能源！Anthropic火速入列納指 專家揭4大核心供應鏈被帶飛",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700809",
+      "published_at": "2026-12-21T21:15:00+08:00"
+    },
+    {
+      "title": "鴻海成立52年首登CES　雙展位強攻這三大領域",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E6%88%90%E7%AB%8B52%E5%B9%B4%E9%A6%96%E7%99%BBces-%E9%9B%99%E5%B1%95%E4%BD%8D%E5%BC%B7%E6%94%BB%E9%80%99%E4%B8%89%E5%A4%A7%E9%A0%98%E5%9F%9F-131100284.html",
+      "published_at": "2026-12-21T21:11:00+08:00"
+    },
+    {
+      "title": "比郭哲榮看更高！周代運喊「台股7萬點」台積電扛一半　再等這5檔發威：是能算的數學題",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/%E6%AF%94%E9%83%AD%E5%93%B2%E6%A6%AE%E7%9C%8B%E6%9B%B4%E9%AB%98-%E5%91%A8%E4%BB%A3%E9%81%8B%E5%96%8A-%E5%8F%B0%E8%82%A17%E8%90%AC%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%89%9B-%E5%8D%8A-125200910.html",
+      "published_at": "2026-12-21T20:52:00+08:00"
+    },
+    {
+      "title": "放空被罵爆！陳嘉偉YouTube遭檢舉下架　本人嗆：收掉了台股不會跌嗎？",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E6%94%BE%E7%A9%BA%E8%A2%AB%E7%BD%B5%E7%88%86-%E9%99%B3%E5%98%89%E5%81%89youtube%E9%81%AD%E6%AA%A2%E8%88%89%E4%B8%8B%E6%9E%B6-%E6%9C%AC%E4%BA%BA%E5%97%86-%E6%94%B6%E6%8E%89%E4%BA%86%E5%8F%B0%E8%82%A1%E4%B8%8D%E6%9C%83%E8%B7%8C%E5%97%8E-124700446.html",
+      "published_at": "2026-12-21T20:47:00+08:00"
+    },
+    {
+      "title": "研調估12月面板價格全面持平 大尺寸電視面板較有機會率先醞釀漲價",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700744",
+      "published_at": "2026-12-21T20:45:11+08:00"
+    },
+    {
+      "title": "「智慧國家行動方案」斥資千億美元 國科會：拚10年建置至少2GW主權AI算力",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700792",
+      "published_at": "2026-12-21T20:43:59+08:00"
+    },
+    {
+      "title": "台股暴漲1083點 收復月線連4紅",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%9A%B4%E6%BC%B21083%E9%BB%9E-%E6%94%B6%E5%BE%A9%E6%9C%88%E7%B7%9A%E9%80%A34%E7%B4%85-123859309.html",
+      "published_at": "2026-12-21T20:38:59+08:00"
+    },
+    {
+      "title": "美股科技股反彈帶動台股大漲逾千點　半導體金融資安族群表現強勢",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%A7%91%E6%8A%80%E8%82%A1%E5%8F%8D%E5%BD%88%E5%B8%B6%E5%8B%95%E5%8F%B0%E8%82%A1%E5%A4%A7%E6%BC%B2%E9%80%BE%E5%8D%83%E9%BB%9E-%E5%8D%8A%E5%B0%8E%E9%AB%94%E9%87%91%E8%9E%8D%E8%B3%87%E5%AE%89%E6%97%8F%E7%BE%A4%E8%A1%A8%E7%8F%BE%E5%BC%B7%E5%8B%A2-123501092.html",
+      "published_at": "2026-12-21T20:35:01+08:00"
+    },
+    {
+      "title": "台積連四漲台股快站回4萬點　中信金領頭金融股族群成交爆量",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%80%A3%E5%9B%9B%E6%BC%B2%E5%8F%B0%E8%82%A1%E5%BF%AB%E7%AB%99%E5%9B%9E4%E8%90%AC%E9%BB%9E-%E4%B8%AD%E4%BF%A1%E9%87%91%E9%A0%98%E9%A0%AD%E9%87%91%E8%9E%8D%E8%82%A1%E6%97%8F%E7%BE%A4%E6%88%90%E4%BA%A4%E7%88%86%E9%87%8F-122606634.html",
+      "published_at": "2026-12-21T20:26:06+08:00"
+    },
+    {
+      "title": "台股狂飆逾千點別急著樂觀！狄驤示警「衰退指標」逼近倒掛　2022年熊市陰影再現",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%8B%82%E9%A3%86%E9%80%BE%E5%8D%83%E9%BB%9E%E5%88%A5%E6%80%A5%E8%91%97%E6%A8%82%E8%A7%80-%E7%8B%84%E9%A9%A4%E7%A4%BA%E8%AD%A6-%E8%A1%B0%E9%80%80%E6%8C%87%E6%A8%99-%E9%80%BC%E8%BF%91%E5%80%92%E6%8E%9B-2022%E5%B9%B4%E7%86%8A%E5%B8%82%E9%99%B0%E5%BD%B1%E5%86%8D%E7%8F%BE-121500006.html",
+      "published_at": "2026-12-21T20:15:00+08:00"
+    },
+    {
+      "title": "聯亞自結11月獲利年增超過3倍 每股大賺2.31元",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700743",
+      "published_at": "2026-12-21T20:04:59+08:00"
+    },
+    {
+      "title": "台股狂飆1083點！葉育碩喊「熟悉的行情回來了」　曝反彈關鍵",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%8B%82%E9%A3%861083%E9%BB%9E-%E8%91%89%E8%82%B2%E7%A2%A9%E5%96%8A-%E7%86%9F%E6%82%89%E7%9A%84%E8%A1%8C%E6%83%85%E5%9B%9E%E4%BE%86%E4%BA%86-%E6%9B%9D%E5%8F%8D%E5%BD%88%E9%97%9C%E9%8D%B5-115300024.html",
+      "published_at": "2026-12-21T19:53:00+08:00"
+    },
+    {
+      "title": "電子業最缺！經部調查近千家企業2度上調綠電需求 2030年需497億度",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700710",
+      "published_at": "2026-12-21T19:50:56+08:00"
+    },
+    {
+      "title": "日本上市公司清水建設取得達欣工15%股權成單一最大股東",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700709",
+      "published_at": "2026-12-21T19:46:23+08:00"
+    },
+    {
+      "title": "台股再漲千點收復月線！連4天收紅  法人：AI行情回歸獲利基本面",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%86%8D%E6%BC%B2%E5%8D%83%E9%BB%9E%E6%94%B6%E5%BE%A9%E6%9C%88%E7%B7%9A-%E9%80%A34%E5%A4%A9%E6%94%B6%E7%B4%85-%E6%B3%95%E4%BA%BA-ai%E8%A1%8C%E6%83%85%E5%9B%9E%E6%AD%B8%E7%8D%B2%E5%88%A9%E5%9F%BA%E6%9C%AC%E9%9D%A2-113551644.html",
+      "published_at": "2026-12-21T19:35:51+08:00"
+    },
+    {
+      "title": "國票金法說》美升息＋台股熱　明年股利恐現12年來最大轉變",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E5%9C%8B%E7%A5%A8%E9%87%91%E6%B3%95%E8%AA%AA-%E7%BE%8E%E5%8D%87%E6%81%AF-%E5%8F%B0%E8%82%A1%E7%86%B1-%E6%98%8E%E5%B9%B4%E8%82%A1%E5%88%A9%E6%81%90%E7%8F%BE12%E5%B9%B4%E4%BE%86%E6%9C%80%E5%A4%A7%E8%BD%89%E8%AE%8A-113544746.html",
+      "published_at": "2026-12-21T19:35:44+08:00"
+    },
+    {
+      "title": "就是現在！外媒喊買台積電　預測2027年底股價輕鬆上看「這數字」",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/%E5%B0%B1%E6%98%AF%E7%8F%BE%E5%9C%A8-%E5%A4%96%E5%AA%92%E5%96%8A%E8%B2%B7%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E9%A0%90%E6%B8%AC2027%E5%B9%B4%E5%BA%95%E8%82%A1%E5%83%B9%E8%BC%95%E9%AC%86%E4%B8%8A%E7%9C%8B-%E9%80%99%E6%95%B8%E5%AD%97-113000224.html",
+      "published_at": "2026-12-21T19:30:00+08:00"
+    },
+    {
+      "title": "台股史上最貴庫藏股！股王信驊砸3.32億買回 1張要價逾1106萬",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%8F%B2%E4%B8%8A%E6%9C%80%E8%B2%B4%E5%BA%AB%E8%97%8F%E8%82%A1%EF%BC%81%E8%82%A1%E7%8E%8B%E4%BF%A1%E9%A9%8A%E7%A0%B8332%E5%84%84%E8%B2%B7%E5%9B%9E-1%E5%BC%B5%E8%A6%81%E5%83%B9%E9%80%BE1106%E8%90%AC-111312195.html",
+      "published_at": "2026-12-21T19:10:15+08:00"
+    },
+    {
+      "title": "賴清德：期待台灣能參與歐洲再工業化進程 提升雙方產業競爭力",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700682",
+      "published_at": "2026-12-21T18:59:58+08:00"
+    },
+    {
+      "title": "特色家禽調理食品廠元進莊IPO案暫訂每股43元上櫃",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700681",
+      "published_at": "2026-12-21T18:51:15+08:00"
+    },
+    {
+      "title": "外資回頭力挺台股！00400A、00981A躍居買超冠亞　這「正2ETF」強漲逾7%、也進補貨名單",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/%E5%A4%96%E8%B3%87%E5%9B%9E%E9%A0%AD%E5%8A%9B%E6%8C%BA%E5%8F%B0%E8%82%A1-00400a-00981a%E8%BA%8D%E5%B1%85%E8%B2%B7%E8%B6%85%E5%86%A0%E4%BA%9E-%E9%80%99-%E6%AD%A32etf-104500909.html",
+      "published_at": "2026-12-21T18:45:00+08:00"
+    },
+    {
+      "title": "台股11月挫跌4092點　全體證券商獲利14億元、月減逾8成",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A111%E6%9C%88%E6%8C%AB%E8%B7%8C4092%E9%BB%9E-%E5%85%A8%E9%AB%94%E8%AD%89%E5%88%B8%E5%95%86%E7%8D%B2%E5%88%A914%E5%84%84%E5%85%83-%E6%9C%88%E6%B8%9B%E9%80%BE8%E6%88%90-104243481.html",
+      "published_at": "2026-12-21T18:42:43+08:00"
+    },
+    {
+      "title": "藥華藥取得奈米抗體全球授權 有助拓展實體腫瘤領域",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700596",
+      "published_at": "2026-12-21T18:32:06+08:00"
+    },
+    {
+      "title": "00406A湧54萬張　成交量台股第一！國家隊4411萬元加碼",
+      "source": "Yahoo股市",
+      "url": "https://tw.news.yahoo.com/00406a%E6%B9%A754%E8%90%AC%E5%BC%B5-%E6%88%90%E4%BA%A4%E9%87%8F%E5%8F%B0%E8%82%A1%E7%AC%AC-%E5%9C%8B%E5%AE%B6%E9%9A%8A4411%E8%90%AC%E5%85%83%E5%8A%A0%E7%A2%BC-103100711.html",
+      "published_at": "2026-12-21T18:31:00+08:00"
+    },
+    {
+      "title": "台股急彈4500＋1000點！他狂賺3000萬曬對帳單「賠在這檔」　邱沁宜：原來神人也會賠錢",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E6%80%A5%E5%BD%884500-1000%E9%BB%9E-%E4%BB%96%E7%8B%82%E8%B3%BA3000%E8%90%AC%E6%9B%AC%E5%B0%8D%E5%B8%B3%E5%96%AE-%E8%B3%A0%E5%9C%A8%E9%80%99%E6%AA%94-%E9%82%B1%E6%B2%81%E5%AE%9C-102500041.html",
+      "published_at": "2026-12-21T18:25:00+08:00"
+    },
+    {
+      "title": "東典1股換3.9股攜手誠美材策略聯盟 強化韌性布局半導體封裝市場",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700592",
+      "published_at": "2026-12-21T18:23:36+08:00"
+    },
+    {
+      "title": "豐興調降廢鋼收購價 鋼筋盤價連二跌",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700593",
+      "published_at": "2026-12-21T18:23:05+08:00"
+    },
+    {
+      "title": "大量科技看2027年營運仍高速成長 訂單直透2027年下半年以後",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700589",
+      "published_at": "2026-12-21T18:21:57+08:00"
+    },
+    {
+      "title": "〈台幣〉外資回來了！狂掃台股472億點火台積電 台幣急升收33.032元",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E5%B9%A3-%E5%A4%96%E8%B3%87%E5%9B%9E%E4%BE%86%E4%BA%86-%E7%8B%82%E6%8E%83%E5%8F%B0%E8%82%A1472%E5%84%84%E9%BB%9E%E7%81%AB%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%8F%B0%E5%B9%A3%E6%80%A5%E5%8D%87%E6%94%B633-032%E5%85%83-101950590.html",
+      "published_at": "2026-12-21T18:19:50+08:00"
+    },
+    {
+      "title": "鉅亨速報 - Factset 最新調查：台化(1326-TW)目標價調降至84.5元，幅度約5.06%",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700586",
+      "published_at": "2026-12-21T18:10:25+08:00"
+    },
+    {
+      "title": "9成新制勞退均領僅57萬！勞團喊雇主提6％升至9% 勞部允2個月內提試算報告",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700557",
+      "published_at": "2026-12-21T18:04:25+08:00"
+    },
+    {
+      "title": "外資買超472億元連2買 狂敲金融股並與投信上演你丟我撿",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700552",
+      "published_at": "2026-12-21T17:40:21+08:00"
+    },
+    {
+      "title": "聖誕行情周三見真章！國安基金兆元銀彈何時注入？",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700551",
+      "published_at": "2026-12-21T17:40:09+08:00"
+    },
+    {
+      "title": "台股攻4萬倒數！反攻行情誰領軍？",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700550",
+      "published_at": "2026-12-21T17:35:46+08:00"
+    },
+    {
+      "title": "釋放4127億活水！期交所首次完成IRS部位「瘦身」11家金融機構受惠省成本",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700404",
+      "published_at": "2026-12-21T17:25:41+08:00"
+    },
+    {
+      "title": "〈立凱法說〉董座張聖時看AI與儲能未來5年訂單「非常好」 聯手日企進軍印度搶攻非紅商機",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700535",
+      "published_at": "2026-12-21T17:13:07+08:00"
+    },
+    {
+      "title": "〈立凱法說〉台南前驅體廠明年Q1試運行 目標Q3完成驗證出貨力拚2028損益兩平",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700492",
+      "published_at": "2026-12-21T17:07:53+08:00"
+    },
+    {
+      "title": "〈國票金法說〉債券「汰舊換新」控管OCI風險迎戰升息 樂天銀法金大躍進",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700497",
+      "published_at": "2026-12-21T17:07:37+08:00"
+    },
+    {
+      "title": "超秦明起上市前競拍底價爲23.48元 明年1/8掛牌IPO",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700534",
+      "published_at": "2026-12-21T17:06:44+08:00"
+    },
+    {
+      "title": "昆桐卡位次世代衛星與手機直連 攜手散熱大廠開闢第二引擎",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700520",
+      "published_at": "2026-12-21T16:54:57+08:00"
+    },
+    {
+      "title": "槓桿洗淨、二次打腳收高！光靠題材不一定會漲？下一波資金大搬風往哪衝",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700496",
+      "published_at": "2026-12-21T16:46:01+08:00"
+    },
+    {
+      "title": "啓碁蟬聯CDP最高評級雙A 躋身全球永續領導企業",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700495",
+      "published_at": "2026-12-21T16:45:38+08:00"
+    },
+    {
+      "title": "〈國票金法說〉明年股利配發率恐難維持9成 順應市場機制審慎評估併購",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6700477",
+      "published_at": "2026-12-21T16:43:45+08:00"
+    }
+  ]
+}
